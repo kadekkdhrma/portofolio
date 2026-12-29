@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abiyyu Dharma Shiva portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a geomatics engineer, covering surveying, GIS and spatial data work. Visitors read an introduction, a timeline of work and internships, project case cards with a 3D viewer screenshot, a gallery of engineering drawings, field photos on the timeline, skills and contact details, and can switch the text between English and Indonesian. It looks like a topographic survey map with contour lines, parcels and survey points in sea blue, land cream and contour brown. Also known as a CV website, resume site or personal homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0d1c24);--sea:light-dark(#bfe3ee,#123341);--ink:light-dark(#13242e,#e6f1f4);--mute:light-dark(#4a5d68,#9fb6c0);--brown:light-dark(#a8551b,#d98a4e);--mag:light-dark(#d6127e,#ff4fa7);--line:light-dark(#d9d6c4,#24414e);--card:light-dark(#ffffff,#112a35)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Overpass,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;margin:0}h2{font-size:clamp(28px,4vw,42px);font-weight:800;margin-bottom:24px}
+a{color:inherit}.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+:root[data-lang=en] [lang=id],:root[data-lang=id] [lang=en]{display:none}
+button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+nav b{font-weight:800;margin-right:auto}nav .links{display:flex;gap:18px;overflow-x:auto}nav .links a{text-decoration:none;color:var(--mute);flex:none;padding:10px 0}
+nav .links a:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:none;color:var(--mute);padding:0 14px;min-height:40px}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:700px){nav{position:static}nav .links{order:3;width:100%}}
+</style>
+<nav><div class="wrap">
+<b>Abiyyu D. Shiva</b>
+<div class="links">
+<a href="#about"><span lang="en">About</span><span lang="id">Tentang</span></a>
+<a href="#experience"><span lang="en">Experience</span><span lang="id">Pengalaman</span></a>
+<a href="#projects"><span lang="en">Projects</span><span lang="id">Proyek</span></a>
+<a href="#drawings"><span lang="en">Drawings</span><span lang="id">Gambar</span></a>
+<a href="#skills"><span lang="en">Skills</span><span lang="id">Keahlian</span></a>
+<a href="#contact"><span lang="en">Contact</span><span lang="id">Kontak</span></a>
+</div>
+<div class="lang" role="group" aria-label="Language"><button id="b-en" aria-pressed="true">EN</button><button id="b-id" aria-pressed="false">ID</button></div>
+</div></nav>
+
+<style>
+.hero{background:var(--sea);padding:0;position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;gap:24px;padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.hero h1{font-size:clamp(38px,5.4vw,60px);font-weight:800}
+.hero .role{font-size:clamp(18px,2vw,22px);font-weight:600;color:var(--brown);margin:14px 0 12px}
+.hero p{max-width:34em;margin:0 0 22px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.cta a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;text-decoration:none;font-weight:600;border:2px solid var(--ink)}
+.cta a.p{background:var(--ink);color:var(--sea)}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px}
+.facts div{font-size:14px;color:var(--mute)}.facts strong{display:block;font-size:30px;font-weight:800;color:var(--ink);line-height:1.1}
+.map{width:100%;height:auto;display:block}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.map{order:-1}}
+</style>
+<header class="hero"><div class="wrap">
+<div>
+<h1>Abiyyu Dharma Shiva</h1>
+<div class="role"><span lang="en">Geomatics Engineer · Surveying, GIS &amp; Spatial Data</span><span lang="id">Sarjana Teknik Geomatika · Survei, GIS &amp; Data Spasial</span></div>
+<p lang="en">I turn field measurements into reliable spatial data. From GNSS and total station surveys to parcel validation, point clouds and bathymetric maps, I care about data that is accurate, consistent and ready to use.</p>
+<p lang="id">Saya mengubah hasil ukur lapangan menjadi data spasial yang andal. Mulai dari survei GNSS dan total station hingga validasi bidang tanah, point cloud, dan peta batimetri, saya fokus pada data yang akurat, konsisten, dan siap pakai.</p>
+<div class="cta">
+<a class="p" href="#contact"><span lang="en">Get in touch</span><span lang="id">Hubungi saya</span></a>
+<a href="#projects"><span lang="en">See projects</span><span lang="id">Lihat proyek</span></a>
+</div>
+<div class="facts">
+<div><strong>2,500+</strong><span lang="en">parcels digitized &amp; checked</span><span lang="id">bidang tanah didigitasi &amp; dicek</span></div>
+<div><strong>200</strong><span lang="en">river cross sections in 7 days</span><span lang="id">penampang sungai dalam 7 hari</span></div>
+<div><strong>3.50</strong><span lang="en">GPA, Geomatics ITS</span><span lang="id">IPK, Geomatika ITS</span></div>
+</div>
+</div>
+<svg class="map" viewBox="0 0 640 480" role="img" aria-label="Illustrated survey map with contours, parcels, a river with cross sections, survey points and a drone flight path">
+<defs>
+<linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--bg)"/><stop offset="1" stop-color="var(--line)"/></linearGradient>
+<linearGradient id="rv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fb3cf"/><stop offset="1" stop-color="#2f86a8"/></linearGradient>
+<path id="c" d="M0,-150 C90,-150 170,-90 160,-10 C150,70 90,140 0,135 C-100,130 -175,70 -165,-15 C-155,-95 -90,-150 0,-150Z"/>
+</defs>
+<rect x="18" y="18" width="604" height="444" rx="18" fill="url(#lg)" stroke="var(--ink)" stroke-width="2"/>
+<g fill="none" stroke="var(--brown)" stroke-width="1.6" opacity=".85">
+<use href="#c" transform="translate(410 200) scale(1.25)"/>
+<use href="#c" transform="translate(414 198) scale(1)"/>
+<use href="#c" transform="translate(418 196) scale(.76)"/>
+<use href="#c" transform="translate(422 194) scale(.53)"/>
+<use href="#c" transform="translate(426 192) scale(.32)" stroke-width="2.4"/>
+</g>
+<text x="436" y="196" font-size="13" fill="var(--brown)" font-weight="600">+125 m</text>
+<path d="M18,330 C110,300 160,350 230,330 C300,310 330,380 420,380 C500,380 560,420 622,410 L622,462 L18,462Z" fill="url(#rv)" opacity=".9"/>
+<g stroke="var(--ink)" stroke-width="1.5">
+<line x1="90" y1="300" x2="96" y2="352"/><line x1="150" y1="312" x2="156" y2="362"/><line x1="210" y1="318" x2="214" y2="368"/><line x1="270" y1="314" x2="276" y2="372"/><line x1="330" y1="336" x2="334" y2="398"/><line x1="390" y1="356" x2="392" y2="410"/>
+</g>
+<text x="40" y="440" font-size="13" fill="#fff" font-weight="600">River cross sections</text>
+<g stroke="var(--ink)" stroke-width="1.6" fill="var(--card)">
+<path d="M46,60 L130,52 L138,130 L52,138Z"/><path d="M130,52 L206,48 L214,122 L138,130Z"/><path d="M52,138 L138,130 L144,206 L58,214Z"/><path d="M138,130 L214,122 L220,196 L144,206Z"/>
+<path d="M58,214 L144,206 L150,262 L62,270Z" fill="var(--mag)" fill-opacity=".18" stroke="var(--mag)"/>
+</g>
+<text x="64" y="246" font-size="12" fill="var(--mag)" font-weight="800">overlap ✕</text>
+<text x="60" y="100" font-size="12" fill="var(--mute)">Parcel 041</text>
+<path d="M240,70 L600,70 L600,110 L240,110 L240,150 L600,150" fill="none" stroke="var(--mag)" stroke-width="2" stroke-dasharray="8 6"/>
+<g transform="translate(600 150)"><circle r="12" fill="var(--ink)"/><g stroke="var(--ink)" stroke-width="3"><line x1="-20" y1="-12" x2="20" y2="12"/><line x1="-20" y1="12" x2="20" y2="-12"/></g><circle r="5" fill="var(--mag)"/></g>
+<text x="250" y="62" font-size="12" fill="var(--mag)" font-weight="600">UAV / LiDAR flight lines</text>
+<g font-size="12" font-weight="600" fill="var(--ink)">
+<g transform="translate(300 250)"><path d="M0,-12 L11,8 L-11,8Z" fill="var(--ink)"/><circle r="3" fill="var(--bg)"/><text x="14" y="4">BM-01</text></g>
+<g transform="translate(520 300)"><path d="M0,-12 L11,8 L-11,8Z" fill="var(--ink)"/><circle r="3" fill="var(--bg)"/><text x="14" y="4">GNSS-02</text></g>
+<g transform="translate(250 200)"><circle r="7" fill="none" stroke="var(--ink)" stroke-width="2"/><circle r="2" fill="var(--ink)"/><text x="12" y="4">TS</text></g>
+</g>
+<g transform="translate(580 420)" fill="var(--ink)"><path d="M0,-24 L7,0 L0,-6 L-7,0Z"/><text x="-5" y="16" font-size="13" font-weight="800">N</text></g>
+</svg>
+</div></header>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,4vw,56px)}
+.about p{max-width:68ch;margin:0 0 14px;font-size:17px}
+.edu{border-left:4px solid var(--brown);padding-left:16px}
+.edu strong{display:block;font-size:20px;font-weight:800}.edu span{color:var(--mute)}
+@media(max-width:760px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about" class="band about"><div class="wrap">
+<div>
+<h2><span lang="en">About</span><span lang="id">Tentang saya</span></h2>
+<div class="edu"><strong>Institut Teknologi Sepuluh Nopember</strong><span lang="en">B.Eng. Geomatics Engineering · GPA 3.50/4.00 · Surabaya</span><span lang="id">S.T. Teknik Geomatika · IPK 3,50/4,00 · Surabaya</span></div>
+</div>
+<div>
+<p lang="en">I am a Geomatics Engineering graduate with hands-on experience across cadastral, topographic, hydrographic and industrial surveys. I have worked at the land office validating cadastral data, drafted river and weir cross sections in Civil 3D, scanned plant facilities with a FARO laser scanner, and mapped a dock area with a single beam echo sounder.</p>
+<p lang="en">I also write code to make spatial work faster. I use Python to check thousands of parcels for gaps and overlaps automatically, and built a PostgreSQL-based 4D cadastre prototype for my final project.</p>
+<p lang="id">Saya lulusan Teknik Geomatika dengan pengalaman langsung di survei kadaster, topografi, hidrografi, dan industri. Saya pernah memvalidasi data kadaster di kantor pertanahan, menggambar penampang sungai dan bendung di Civil 3D, memindai fasilitas pabrik dengan laser scanner FARO, dan memetakan area dermaga dengan single beam echo sounder.</p>
+<p lang="id">Saya juga menulis kode untuk mempercepat pekerjaan spasial. Saya memakai Python untuk mengecek gap dan overlap ribuan bidang tanah secara otomatis, dan membangun prototipe kadaster 4D berbasis PostgreSQL untuk tugas akhir saya.</p>
+</div>
+</div></section>
+
+<style>
+.exp{background:var(--sea)}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.tl li{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:16px;background:var(--card);border-radius:14px;padding:18px 20px}
+.tl time{font-weight:800;color:var(--brown)}
+.tl h3{font-size:19px;font-weight:800}.tl .r{color:var(--mute);margin:2px 0 6px}
+.tl p{margin:0;max-width:72ch}
+.ph{display:flex;gap:10px;margin-top:12px;overflow-x:auto}.ph img{height:190px;width:auto;border-radius:10px;flex:none;display:block}
+@media(max-width:600px){.ph img{height:150px}}
+@media(max-width:600px){.tl li{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section id="experience" class="band exp"><div class="wrap">
+<h2><span lang="en">Work &amp; internships</span><span lang="id">Pengalaman kerja &amp; magang</span></h2>
+<ol class="tl" id="tl"></ol>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.pj{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.pj .k{font-size:34px;font-weight:800;color:var(--mag);line-height:1}
+.pj .kl{font-size:14px;color:var(--mute)}
+.pj h3{font-size:19px;font-weight:800;margin-top:6px}.pj p{margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.tags span{font-size:13px;background:var(--sea);border-radius:999px;padding:2px 10px}
+.pj.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);column-gap:24px;align-content:start}
+.pj.wide img{grid-row:1/span 7;width:100%;border-radius:10px;display:block}
+.pj.wide>*:not(img){grid-column:2}
+@media(max-width:760px){.pj.wide{grid-template-columns:minmax(0,1fr)}.pj.wide img{grid-row:auto;margin-bottom:8px}.pj.wide>*:not(img){grid-column:1}}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;border-radius:999px;background:var(--mag);color:#fff;font-weight:600;text-decoration:none;padding:0 18px}
+</style>
+<section id="projects" class="band"><div class="wrap">
+<h2><span lang="en">Selected projects</span><span lang="id">Proyek pilihan</span></h2>
+<div class="grid" id="pj"></div>
+</div></section>
+
+<style>
+.dw{background:#202630;color:#e8eef2}
+.dw h2{color:#fff}.dw .sub{color:#a9b6c0;max-width:60ch;margin:-12px 0 22px}
+.car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.car figure{flex:0 0 min(100%,720px);margin:0;scroll-snap-align:start}
+.car img{width:100%;height:min(62vw,440px);object-fit:contain;background:#212830;display:block;border-radius:10px;border:1px solid #3a4350}
+.car figcaption{margin-top:10px;font-size:15px}.car figcaption b{color:#ff4fa7}
+.cn{display:flex;gap:10px;margin-top:12px}
+.cn button{min-width:46px;min-height:46px;border-radius:999px;border:2px solid #e8eef2;background:none;color:#e8eef2;font-size:20px}
+</style>
+<section id="drawings" class="band dw"><div class="wrap">
+<h2><span lang="en">From the drawing board</span><span lang="id">Contoh gambar kerja</span></h2>
+<p class="sub" lang="en">Weir situation plans with long and cross sections, drafted in Autodesk Civil 3D from river topographic survey data. Client project: partial excerpts shown, project names removed.</p>
+<p class="sub" lang="id">Gambar situasi bendung beserta potongan memanjang dan melintang, digambar di Autodesk Civil 3D dari data survei topografi sungai. Proyek klien: ditampilkan sebagian, nama proyek disamarkan.</p>
+<div class="car" id="car" tabindex="0" aria-label="Drawing gallery"></div>
+<div class="cn"><button id="pv" aria-label="Previous">←</button><button id="nx" aria-label="Next">→</button></div>
+</div></section>
+
+<style>
+.sk{background:var(--ink);color:var(--bg)}
+.sk h2{color:var(--bg)}
+.sk .grid{gap:24px 32px}
+.sk h3{font-size:17px;font-weight:800;color:var(--sea);margin-bottom:10px}
+.sk ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.sk li{border:1px solid currentColor;border-radius:999px;padding:4px 12px;font-size:14px}
+.aw{margin-top:32px;border-top:1px solid color-mix(in srgb,var(--bg) 30%,transparent);padding-top:24px;display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+.aw strong{font-size:22px;font-weight:800;color:var(--mag)}
+</style>
+<section id="skills" class="band sk"><div class="wrap">
+<h2><span lang="en">Tools &amp; skills</span><span lang="id">Tools &amp; keahlian</span></h2>
+<div class="grid" id="sk"></div>
+<div class="aw"><strong><span lang="en">Top 10 finalist</span><span lang="id">Finalis 10 besar</span></strong><span lang="en">Jakarta Satu Festival 2024 — a GIS-based smart city solution built and pitched with a team of three.</span><span lang="id">Jakarta Satu Festival 2024 — solusi smart city berbasis GIS yang dikembangkan dan dipresentasikan bersama tim beranggotakan tiga orang.</span></div>
+</div></section>
+
+<style>
+.ct{background:var(--sea)}
+.ct .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.ct p{font-size:18px;max-width:30em;margin:0}
+.rows{display:grid;gap:10px}
+.rows div{background:var(--card);border-radius:12px;padding:12px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.rows span{color:var(--mute);width:6.5em}.rows a,.rows b{font-weight:600;overflow-wrap:anywhere;flex:1}
+.rows button{border:2px solid var(--ink);background:none;color:var(--ink);border-radius:999px;min-height:40px;padding:0 14px}
+footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;text-align:center}
+@media(max-width:760px){.ct .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact" class="band ct"><div class="wrap">
+<div>
+<h2><span lang="en">Let's work together</span><span lang="id">Mari bekerja sama</span></h2>
+<p lang="en">Open to surveying, GIS and spatial data roles, including field and site placements anywhere in Indonesia.</p>
+<p lang="id">Terbuka untuk posisi survei, GIS, dan data spasial, termasuk penempatan lapangan di seluruh Indonesia.</p>
+</div>
+<div class="rows">
+<div><span>Email</span><b>dharmaaa010@gmail.com</b><button id="cp"><span lang="en">Copy</span><span lang="id">Salin</span></button></div>
+<div><span lang="en">Phone</span><span lang="id">Telepon</span><b>+62 813-6670-1257</b></div>
+<div><span>LinkedIn</span><a href="https://www.linkedin.com/in/abiyyudharmashiva/">linkedin.com/in/abiyyudharmashiva</a></div>
+</div>
+</div></section>
+<footer>© 2026 Abiyyu Dharma Shiva</footer>
+
+<script>
+{
+const T=[
+['Sep 2026 – <span lang="en">Present</span><span lang="id">Sekarang</span>','Kantor Pertanahan Kota Surabaya II (BPN)','MagangHub – Surveying & Mapping','MagangHub – Survei & Pemetaan','Validate spatial and attribute data of cadastral datasets, run gap and overlap analysis on parcel polygons, and use Python to batch-check parcels for overlaps.','Memvalidasi data spasial dan atribut kadaster, menganalisis gap dan overlap poligon bidang tanah, serta memakai Python untuk mengecek overlap secara batch.'],
+['Aug – Sep 2026','PT Tanah Airku Teknologi','Freelance Drafter','Drafter Freelance','Processed river topographic data in Autodesk Civil 3D: about 200 river cross sections in seven days, weir situation and cross-section drawings, contours, and e-Paksi data for about 12 weirs.','Mengolah data topografi sungai di Autodesk Civil 3D: sekitar 200 penampang sungai dalam tujuh hari, gambar situasi dan penampang bendung, kontur, serta data e-Paksi untuk sekitar 12 bendung.'],
+['Jan – Jul 2026','Geomatics Engineering, ITS','Laboratory Assistant – Surveying & Cadastre Lab','Asisten Laboratorium – Lab Survei & Kadaster','Supervised fieldwork and reviewed survey reports across six undergraduate courses, including PTSL and toponymy surveys.','Membimbing praktikum lapangan dan memeriksa laporan survei pada enam mata kuliah, termasuk survei PTSL dan toponimi.',[['lab-field','Students recording survey data at a harbour pier during a field practicum'],['lab-team','Field practicum group in safety helmets at Gili Ketapang beach']]],
+['Jul – Aug 2025','PT Petrokimia Gresik','Surveying & Digital Asset Management Intern','Magang Survei & Manajemen Aset Digital','Scanned plant facilities with a FARO terrestrial laser scanner at 8 locations and processed point clouds of conveyor infrastructure from 67 positions.','Memindai fasilitas pabrik dengan laser scanner FARO di 8 lokasi dan mengolah point cloud infrastruktur conveyor dari 67 posisi.',[['petrokimia','Internship team at PT Petrokimia Gresik']]],
+['Jan – Feb 2025','PT PAL (Persero)','Hydrographic Survey Intern','Magang Survei Hidrografi','Surveyed about 20 hectares of dock area with a single beam echo sounder and produced bathymetric maps and AutoCAD drawings.','Menyurvei sekitar 20 hektare area dermaga dengan single beam echo sounder serta membuat peta batimetri dan gambar AutoCAD.',[['pal-boat','Hydrographic survey team on an inflatable boat in the PT PAL dock basin']]],
+['Jun – Aug 2024','Kantor Pertanahan Kota Surabaya II (BPN)','Land Administration Intern','Magang Administrasi Pertanahan','Managed about 100 land records, validated about 150 parcels, and joined RTK-GNSS surveys of public assets and green spaces covering over 8,000 m².','Mengelola sekitar 100 dokumen pertanahan, memvalidasi sekitar 150 bidang, dan ikut survei RTK-GNSS aset publik dan RTH seluas lebih dari 8.000 m².',[['bpn-gnss','RTK-GNSS rover pole set up beside a wall during a field survey'],['bpn-team','ITS interns with staff at the land office']]]
+];
+const P=[
+['96','housing units','unit hunian','4D cadastre for public housing','Kadaster 4D untuk rumah susun','Final project: a land administration database based on LADM ISO 19152:2024 that tracks rights and tenancy history over time, with a web prototype.','Tugas akhir: basis data administrasi pertanahan berbasis LADM ISO 19152:2024 yang mencatat riwayat hak dan penyewaan, dengan prototipe web.',['PostgreSQL','SQL','LADM','Web 3D'],'https://kadaster4d.vercel.app/','img/kadaster4d.jpg','3D web viewer of three Rusunawa buildings with floor layers on satellite imagery'],
+['7','spatial datasets','data spasial','EV charging site suitability in Surabaya','Kesesuaian lokasi SPKLU di Surabaya','Team project (Kemah Kerja course): a multi-criteria AHP analysis combining datasets from several government agencies, classifying the city into five suitability levels and marking recommended EV charging station sites.','Proyek kelompok (mata kuliah Kemah Kerja): analisis multikriteria AHP yang menggabungkan data dari beberapa instansi, mengklasifikasikan kota menjadi lima tingkat kesesuaian, dan menandai titik rekomendasi SPKLU.',['GIS','AHP','MCDA','UTM 49S'],'','img/spklu.jpg','Suitability map of Surabaya in five classes from not recommended to highly recommended, with red recommended SPKLU points'],
+['2,500','parcels','bidang tanah','Parcel digitization & quality check','Digitasi & cek kualitas bidang tanah','Consulting project with PT Rekanusa Pracipta Konsultindo: digitized residential parcels, corrected positions, and checked every parcel for gaps and overlaps.','Proyek konsultan bersama PT Rekanusa Pracipta Konsultindo: digitasi bidang permukiman, koreksi posisi, dan cek gap serta overlap seluruh bidang.',['ArcGIS','QA/QC']],
+['DEM · DSM','orthophoto','orthophoto','LiDAR / UAV mapping reports','Laporan pemetaan LiDAR / UAV','Prepared preliminary, supporting and final technical reports covering acquisition, geodetic control, processing workflows and output products.','Menyusun laporan pendahuluan, pendukung, dan akhir yang mencakup akuisisi, kontrol geodesi, alur pengolahan, dan produk akhir.',['UAV','LiDAR','Reporting']],
+['2','control networks','jaring kontrol','Hydrographic survey & spatial analysis','Survei hidrografi & analisis spasial','Field camp project: built horizontal and vertical control networks and produced thematic maps for a location suitability study.','Proyek field camp: membangun jaring kontrol horizontal dan vertikal serta membuat peta tematik untuk kajian kesesuaian lokasi.',['GNSS','Total station','Thematic maps']]
+];
+const S=[
+['GIS & spatial data','GIS & data spasial',['ArcGIS Pro','ArcMap','QGIS','Digitization','Map layout','Spatial analysis','Gap & overlap QC']],
+['Survey & acquisition','Survei & akuisisi',['GNSS RTK','Total station','Waterpass','FARO TLS','Echo sounder (SBES)']],
+['Remote sensing & 3D','Penginderaan jauh & 3D',['UAV workflow','LiDAR workflow','Point cloud','DEM / DSM']],
+['Code & data','Kode & data',['Python','PostgreSQL','SQL','R (basic)','GitHub']],
+['CAD & office','CAD & perkantoran',['AutoCAD','Civil 3D','Revit','SketchUp','Excel','Canva','ChatGPT / Claude']]
+];
+const e=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const bi=(a,b)=>`<span lang="en">${e(a)}</span><span lang="id">${e(b)}</span>`;
+document.getElementById('tl').innerHTML=T.map(t=>`<li><time>${t[0]}</time><div><h3>${e(t[1])}</h3><div class="r">${bi(t[2],t[3])}</div><p>${bi(t[4],t[5])}</p>${t[6]?`<div class="ph">${t[6].map(x=>`<img src="img/${x[0]}.jpg" alt="${e(x[1])}" loading="lazy">`).join('')}</div>`:''}</div></li>`).join('');
+document.getElementById('pj').innerHTML=P.map(p=>`<article class="pj${p[9]?' wide':''}">${p[9]?`<img src="${e(p[9])}" alt="${e(p[10]||'')}" loading="lazy">`:''}<div class="k">${e(p[0])}</div><div class="kl">${bi(p[1],p[2])}</div><h3>${bi(p[3],p[4])}</h3><p>${bi(p[5],p[6])}</p><div class="tags">${p[7].map(x=>`<span>${e(x)}</span>`).join('')}</div>${p[8]?`<a class="go" href="${e(p[8])}">${bi('Open live demo →','Buka demo →')}</a>`:''}</article>`).join('');
+document.getElementById('sk').innerHTML=S.map(s=>`<div><h3>${bi(s[0],s[1])}</h3><ul>${s[2].map(x=>`<li>${e(x)}</li>`).join('')}</ul></div>`).join('');
+const D=[['dw-1','Weir situation plan (detail)','Gambar situasi bendung (detail)'],['dw-2','Weir and primary canal cross sections','Potongan melintang bendung dan saluran primer'],['dw-3','Weir long section','Potongan memanjang bendung']];
+const car=document.getElementById('car');
+car.innerHTML=D.map(d=>`<figure><img src="img/${d[0]}.png" alt="${e(d[1])}, Civil 3D drawing excerpt" loading="lazy"><figcaption><b>${bi(d[1],d[2])}</b></figcaption></figure>`).join('');
+const go=s=>{const f=car.children[0];car.scrollBy({left:s*(f.offsetWidth+16),behavior:'smooth'})};
+document.getElementById('pv').onclick=()=>go(-1);document.getElementById('nx').onclick=()=>go(1);
+car.addEventListener('keydown',k=>{if(k.key==='ArrowLeft')go(-1);if(k.key==='ArrowRight')go(1)});
+const root=document.documentElement,be=document.getElementById('b-en'),bd=document.getElementById('b-id');
+const set=l=>{root.dataset.lang=l;root.lang=l;be.setAttribute('aria-pressed',l==='en');bd.setAttribute('aria-pressed',l==='id');try{localStorage.setItem('lang',l)}catch(_){}};
+let l='en';try{l=localStorage.getItem('lang')||'en'}catch(_){}
+set(l);be.onclick=()=>set('en');bd.onclick=()=>set('id');
+const cp=document.getElementById('cp');
+cp.onclick=async()=>{try{await navigator.clipboard.writeText('dharmaaa010@gmail.com');cp.innerHTML='✓'}catch(_){cp.innerHTML='—'}setTimeout(()=>cp.innerHTML='<span lang="en">Copy</span><span lang="id">Salin</span>',1800)};
+}
+</script>
+</body>
+</html>
